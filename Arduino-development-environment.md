@@ -1,3 +1,0 @@
-To run code on an Arduino, you need to install the [Arduino IDE](https://www.arduino.cc/en/Main/Software). Some Linux distributions include the IDE in their repositories. On Ubuntu, for instance, you can install it with `sudo apt-get install arduino`.
-
-To build and upload the floppy controller code, you'll also need the [TimerOne library](https://github.com/PaulStoffregen/TimerOne). See the instructions for installing Arduino libraries [here](https://www.arduino.cc/en/Guide/Libraries).
